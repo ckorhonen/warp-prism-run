@@ -1,17 +1,18 @@
-# Prism Run verification
+# Prism Run 1.1 preview 5 verification
 
-The initial local builds used Xcode 27.3 and a Mac with Metal. The Apple TV tests ran on the tvOS 27.0 simulator at 1920 × 1080.
+Xcode 27.3 built version 1.1 (build 6) of the Mac viewer, tvOS device and simulator Release targets from clean exports. The Mac screen saver and both apps use the same [Metal program](../Resources/Flight.msl).
 
 | Check | Result |
 | --- | --- |
-| Release app targets | tvOS device SDK, tvOS simulator and macOS compiled from a clean export |
-| Screensaver | Universal arm64 and x86_64 bundle. Preview and full-size host tests passed resize, GPU completion, pause and resume |
-| Motion | Landscape and portrait captures continued through the 64-second shader clock boundary |
-| Mac viewer | Three offscreen PNG exports at 960 × 540. The effect modes also produced distinct GPU images at representative timestamps |
-| TV controls | The simulated remote exercised preset changes, dispersion, color, speed, star density, halo, brightness, timer, wake, pause and relaunch |
+| Mac screen saver | Developer ID signature, notarization and stapled ticket verified on the extracted universal arm64 and x86_64 bundle |
+| Mac host | Preview and full-size views passed all 11 checks. The pause test waits for pending GPU work and injects a late animation tick before checking the frame count |
+| Motion | Landscape and portrait renders remained animated across the 64-second shader clock boundary |
+| Mac viewer | Three 960 × 540 PNG exports. The dispersion modes all gave distinct renders at 3.5 seconds |
+| Apple TV simulator | The remote test passed for presets, dispersion, color, speed, star density, halo, brightness, sleep, wake, pause and restoration after relaunch |
+| Apple TV 4K simulator | Two 3840 × 2160 captures of the Release build showed motion |
 
-[Simulator capture](controls.jpg) · [Default renderer frame](preview.jpg)
+[Remote controls](controls.jpg) · [Default flight](preview.jpg)
 
-The Swift apps and the Objective-C saver load identical shader bytes. The SHA-256 of the initial Metal source is `dc0a8ed22754ff9e295b7c62a964796a7eb508cef63e94f627067636beca9d40`.
+Metal source SHA-256 `ffb3a7d1c211b1981a27f1840d1b0f834e703c8b37274330c6a1a33bf22b57c5`
 
-Measured on the development Mac during offscreen capture, the renderer drew 360 frames at 1920x1080. The mean GPU time per frame was 0.179 ms. This measures GPU execution only. Physical Apple TV frame pacing, thermal behavior and Siri Remote use still need device testing. The saver host ran offscreen. Visible playback through System Settings and the Mac save panel were not exercised.
+Rendered 900 frames at 1920 × 1080. Mean GPU time 0.417 ms. The timing covers GPU execution during offscreen capture on the development Mac. A physical Apple TV, a physical Siri Remote, an Intel Mac, installation through System Settings and the Mac save panel remain untested.

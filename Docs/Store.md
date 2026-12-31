@@ -1,8 +1,8 @@
 # Prism Run
 
-**Split starlight into color**
+**A quiet flight through stars**
 
-Isolated stars split into red, gold and blue as they race past. The black space between them makes every close pass stand out. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
+Fly through a black sky scattered with fine white stars. Look closely as a long trail passes and you may catch a blue tail and a glint of gold or ruby at the tip. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
 
 Each frame is drawn live on your device. On Apple TV, press the center of the remote to choose a preset or fine-tune speed, light and color. Start a sleep timer for a quiet wind-down. On Mac, use full screen for an uninterrupted view, or pause and save a frame as a PNG.
 

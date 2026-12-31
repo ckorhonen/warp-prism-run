@@ -2,7 +2,19 @@
 
 ## Supported versions
 
-Security fixes are considered for the latest release on the `main` branch.
+Security fixes are considered for the latest stable release. If you find a problem in a preview or a source build, include its tag or commit in your report.
+
+## Verify a Mac download
+
+Use [GitHub Releases](https://github.com/ckorhonen/warp-prism-run/releases). For the stable ZIP, download `SHA256SUMS` from the same release. Run these commands in the download folder and compare the first result with the ZIP entry in that file. Unzip the archive before running the last two checks.
+
+```sh
+shasum -a 256 "prism-run-macOS.zip"
+codesign --verify --strict --verbose=2 "Prism Run.saver"
+xcrun stapler validate "Prism Run.saver"
+```
+
+The last check requires Apple's developer tools. If a checksum differs or verification fails, leave the saver uninstalled and report the release tag and filename. Local builds use an ad hoc signature and have no notarization ticket.
 
 ## Reporting a vulnerability
 

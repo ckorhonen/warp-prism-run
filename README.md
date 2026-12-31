@@ -2,11 +2,11 @@
 
 Fly through a black sky scattered with fine white stars. Look closely as a long trail passes and you may catch a blue tail and a glint of gold or ruby at the tip.
 
-**[Download Prism Run for macOS](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-macOS.zip)** · [15-second preview](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-1080p60.mp4) · [Disk image and checksums](https://github.com/ckorhonen/warp-prism-run/releases/latest)
+**[Download Prism Run for macOS](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-macOS.zip)** · [Watch 1.0 (MP4)](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-1080p60.mp4) · [Disk image and checksums](https://github.com/ckorhonen/warp-prism-run/releases/latest)
 
-The image below shows the [1.1 preview](https://github.com/ckorhonen/warp-prism-run/releases/tag/mac-v1.1.0-rc.5). The stable download is version 1.0.
+**[Watch 1.1 (MP4)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)** · [Download the 1.1 preview](https://github.com/ckorhonen/warp-prism-run/releases/tag/mac-v1.1.0-rc.5) · The image below shows this version.
 
-![Prism Run rendered in Metal](Docs/preview.jpg)
+[![Prism Run rendered in Metal. Watch the 15-second preview.](Docs/preview.jpg)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)
 
 [Build checks](Docs/Verification.md) · [Apple TV controls](#apple-tv) · [Mac viewer](#mac-viewer)
 

@@ -2,7 +2,7 @@
 
 **Split starlight into color**
 
-Watch white stars pass through black space. The closest streaks leave a faint rainbow, from a blue tail to a warm red tip. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
+Watch tiny stars gather in deep black space. As they rush past, the brightest trails split from cobalt to gold and flare at the tip. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
 
 Each frame is drawn live on your device. On Apple TV, press the center of the remote to choose a preset or fine-tune speed, light and color. Start a sleep timer for a quiet wind-down. On Mac, use full screen for an uninterrupted view, or pause and save a frame as a PNG.
 

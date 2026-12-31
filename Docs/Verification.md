@@ -1,6 +1,6 @@
-# Prism Run 1.1 verification
+# Prism Run 1.1 preview 3 verification
 
-Xcode 27.3 built the Mac viewer, tvOS device and simulator Release targets from clean exports. The Mac screen saver and both apps use the same [Metal program](../Resources/Flight.msl).
+Xcode 27.3 built version 1.1 (build 4) of the Mac viewer, tvOS device and simulator Release targets from clean exports. The Mac screen saver and both apps use the same [Metal program](../Resources/Flight.msl).
 
 | Check | Result |
 | --- | --- |
@@ -13,6 +13,6 @@ Xcode 27.3 built the Mac viewer, tvOS device and simulator Release targets from 
 
 [Remote controls](controls.jpg) · [Default flight](preview.jpg)
 
-Metal source SHA-256 `4fb939fcb4f1d9cb65cc8df14be904ac752822ab81dd3e020d6f993cc35d6356`
+Metal source SHA-256 `f5cf82cc831a39ddc900e5c900979984970755fa4168ad0ad9ae6d68aee29333`
 
-Rendered 600 frames at 1920 × 1080. Mean GPU time 0.258 ms. The timing covers GPU execution during offscreen capture on the development Mac. A physical Apple TV, a physical Siri Remote, installation through System Settings and the Mac save panel remain untested.
+Rendered 600 frames at 1920 × 1080. Mean GPU time 0.650 ms. The timing covers GPU execution during offscreen capture on the development Mac. A physical Apple TV, a physical Siri Remote, an Intel Mac, installation through System Settings and the Mac save panel remain untested.

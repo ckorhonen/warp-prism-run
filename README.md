@@ -1,6 +1,6 @@
 # Prism Run
 
-Watch white stars pass through black space. The closest streaks leave a faint rainbow, from a blue tail to a warm red tip.
+Watch tiny stars gather in deep black space. As they rush past, the brightest trails split from cobalt to gold and flare at the tip.
 
 ![Prism Run rendered in Metal](Docs/preview.jpg)
 

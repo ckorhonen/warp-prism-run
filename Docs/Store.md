@@ -1,8 +1,8 @@
 # Prism Run
 
-**Split starlight into color**
+**A quiet flight through stars**
 
-Watch tiny stars gather in deep black space. As they rush past, the brightest trails split from cobalt to gold and flare at the tip. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
+Drift through a deep black sky scattered with fine white stars. Most leave short dashes. A few pass close enough to leave a longer trail edged with color. Change the dispersion to blend the spectrum, isolate white light or sharpen the separation between colors.
 
 Each frame is drawn live on your device. On Apple TV, press the center of the remote to choose a preset or fine-tune speed, light and color. Start a sleep timer for a quiet wind-down. On Mac, use full screen for an uninterrupted view, or pause and save a frame as a PNG.
 

@@ -1,6 +1,6 @@
 # Prism Run
 
-Watch tiny stars gather in deep black space. As they rush past, the brightest trails split from cobalt to gold and flare at the tip.
+Drift through a deep black sky scattered with fine white stars. Most leave short dashes. A few pass close enough to leave a longer trail edged with color.
 
 ![Prism Run rendered in Metal](Docs/preview.jpg)
 

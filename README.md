@@ -2,11 +2,9 @@
 
 Fly through a black sky scattered with fine white stars. Look closely as a long trail passes and you may catch a blue tail and a glint of gold or ruby at the tip.
 
-**[Download Prism Run for macOS](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-macOS.zip)** · [Watch 1.0 (MP4)](https://github.com/ckorhonen/warp-prism-run/releases/latest/download/prism-run-1080p60.mp4) · [Disk image and checksums](https://github.com/ckorhonen/warp-prism-run/releases/latest)
+**[Watch the 15-second preview (MP4)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)** · [Download for Mac](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-macOS.zip) · [1.1 Preview 5 and checksums](https://github.com/ckorhonen/warp-prism-run/releases/tag/mac-v1.1.0-rc.5)
 
-**[Watch 1.1 (MP4)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)** · [Download the 1.1 preview](https://github.com/ckorhonen/warp-prism-run/releases/tag/mac-v1.1.0-rc.5) · The image below shows this version.
-
-[![Prism Run rendered in Metal. Watch the 15-second preview.](Docs/preview.jpg)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)
+[![Fine white stars with traces of color on the longest trails. Watch Prism Run in motion.](Docs/preview.jpg)](https://github.com/ckorhonen/warp-prism-run/releases/download/mac-v1.1.0-rc.5/prism-run-1080p60.mp4)
 
 [Build checks](Docs/Verification.md) · [Apple TV controls](#apple-tv) · [Mac viewer](#mac-viewer)
 
@@ -74,29 +72,29 @@ Run `./Tools/CheckViewer.sh` on a Mac with Metal. It builds the Swift renderer, 
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ckorhonen/warp-farpoint">
-<img src="Docs/Flights/farpoint.jpg" width="240" alt="Farpoint preview — A distant sun through blue and copper clouds">
+<img src="Docs/Flights/farpoint.jpg" width="240" alt="Farpoint preview — A distant sun beyond blue and copper clouds">
 <br><strong>Farpoint</strong></a>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ckorhonen/warp-blueshift">
-<img src="Docs/Flights/blueshift.jpg" width="240" alt="Blueshift preview — Blue clouds curling around a white opening">
+<img src="Docs/Flights/blueshift.jpg" width="240" alt="Blueshift preview — A curling blue tunnel with a bright white opening">
 <br><strong>Blueshift</strong></a>
 </td>
 </tr>
 <tr>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ckorhonen/warp-crimson-drift">
-<img src="Docs/Flights/crimson-drift.jpg" width="240" alt="Crimson Drift preview — Scarlet clouds with dark pockets and distant lightning">
+<img src="Docs/Flights/crimson-drift.jpg" width="240" alt="Crimson Drift preview — Scarlet storm clouds and dark folds of vapor">
 <br><strong>Crimson Drift</strong></a>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ckorhonen/warp-emberfall">
-<img src="Docs/Flights/emberfall.jpg" width="240" alt="Emberfall preview — A rolling storm of glowing fragments and hot cinders">
+<img src="Docs/Flights/emberfall.jpg" width="240" alt="Emberfall preview — Glowing fragments and cinders in a dark sky">
 <br><strong>Emberfall</strong></a>
 </td>
 <td align="center" valign="top" width="33%">
 <a href="https://github.com/ckorhonen/warp-slipstream">
-<img src="Docs/Flights/slipstream.jpg" width="240" alt="Slipstream preview — Blue shafts of light bending through a turning current">
+<img src="Docs/Flights/slipstream.jpg" width="240" alt="Slipstream preview — Stars banking through a deep blue channel of light">
 <br><strong>Slipstream</strong></a>
 </td>
 </tr>

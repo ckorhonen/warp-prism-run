@@ -1,6 +1,6 @@
 # Prism Run
 
-Drift through a deep black sky scattered with fine white stars. Most leave short dashes. A few pass close enough to leave a longer trail edged with color.
+Fly through a black sky scattered with fine white stars. Look closely as a long trail passes and you may catch a blue tail and a glint of gold or ruby at the tip.
 
 ![Prism Run rendered in Metal](Docs/preview.jpg)
 

@@ -1,8 +1,10 @@
 # Prism Run
 
-Isolated stars split into red, gold and blue as they race past. The black space between them makes every close pass stand out.
+Watch white stars pass through black space. The closest streaks leave a faint rainbow, from a blue tail to a warm red tip.
 
 ![Prism Run rendered in Metal](Docs/preview.jpg)
+
+[Build checks](Docs/Verification.md) · [Apple TV controls](#apple-tv) · [Mac viewer](#mac-viewer)
 
 ## Mac screen saver
 
